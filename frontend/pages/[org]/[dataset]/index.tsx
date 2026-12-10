@@ -235,7 +235,11 @@ function TitleSection({ dataset }: { dataset: Dataset }) {
             )}
           </div>
           {dataset.ann_arbor_dataset_type != "dataset" && (
-            <Link href={dataset.visualization_url ?? ""} target="_blank">
+            <Link
+              href={dataset.visualization_url ?? ""}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button className="text-base font-bold text-white bg-ann-arbor-accent-green hover:bg-opacity-90 mt-7 py-2 px-4">
                 Visit {dataset.ann_arbor_dataset_type}{" "}
                 <ExternalLinkIcon
@@ -333,7 +337,11 @@ function OverviewContent({ dataset }: { dataset: Dataset }) {
           Export metadata in
         </h2>
         <div className="flex space-x-4 mb-2 text-base font-normal">
-          <Link href={`${ckanUrl}/dataset/${dataset.name}.xml`} target="_blank">
+          <Link
+            href={`${ckanUrl}/dataset/${dataset.name}.xml`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Button
               variant="link"
               className="p-0 h-auto hover:underline font-normal"
@@ -341,7 +349,11 @@ function OverviewContent({ dataset }: { dataset: Dataset }) {
               <Download size={16} className="text-ann-arbor-primary-blue" /> RDF
             </Button>
           </Link>
-          <Link href={`${ckanUrl}/dataset/${dataset.name}.ttl`} target="_blank">
+          <Link
+            href={`${ckanUrl}/dataset/${dataset.name}.ttl`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Button
               variant="link"
               className="p-0 h-auto hover:underline font-normal"
@@ -352,6 +364,7 @@ function OverviewContent({ dataset }: { dataset: Dataset }) {
           <Link
             href={`${ckanUrl}/dataset/${dataset.name}.jsonld`}
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Button
               variant="link"
@@ -370,7 +383,8 @@ function OverviewContent({ dataset }: { dataset: Dataset }) {
           <a
             href={dataset.url}
             className="text-sm text-ann-arbor-primary-blue hover:underline"
-            target={"_blank"}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             {dataset.url}
           </a>
@@ -413,6 +427,7 @@ function OverviewContent({ dataset }: { dataset: Dataset }) {
             className="no-underline text-sm text-ann-arbor-primary-blue hover:underline"
             href={dataset.license_url}
             target="_blank"
+            rel="noopener noreferrer"
           >
             {dataset.license_title}
           </Link>

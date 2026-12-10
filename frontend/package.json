@@ -40,7 +40,7 @@
     "date-fns": "^4.1.0",
     "lucide-react": "^0.518.0",
     "minisearch": "^5.0.0",
-    "next": "^13.0.0",
+    "next": "^14.2.35",
     "next-seo": "^5.5.0",
     "papaparse": "^5.5.1",
     "primereact": "^10.9.1",

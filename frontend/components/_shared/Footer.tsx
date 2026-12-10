@@ -105,7 +105,12 @@ export function Footer() {
               <div className="flex flex-row gap-7">
                 {socialMediaLinks.map((sm) => {
                   return (
-                    <Link key={sm.href} href={sm.href} target="_blank">
+                    <Link
+                      key={sm.href}
+                      href={sm.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <Image
                         src={sm.image_url}
                         alt={sm.alt}
@@ -133,6 +138,11 @@ export function Footer() {
                           href={l.href}
                           className="text-lg"
                           target={l.target ?? undefined}
+                          rel={
+                            l.target === "_blank"
+                              ? "noopener noreferrer"
+                              : undefined
+                          }
                         >
                           {l.title}
                         </a>
@@ -148,13 +158,18 @@ export function Footer() {
               Powered by{" "}
               <Link
                 href="http://portaljs.com"
-                target={"_blank"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="underline text-ann-arbor-accent-green font-semibold"
               >
                 PortalJS
               </Link>{" "}
               from{" "}
-              <Link href="https://datopian.com" target={"_blank"}>
+              <Link
+                href="https://datopian.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Image
                   src="/images/logos/datopian-logo.png"
                   alt="Datopian.com"

@@ -97,6 +97,7 @@ export default function NavBar() {
               <div key={`navbar-link-${link.href}`}>
                 <Link
                   target={link.target ?? undefined}
+                  rel={link.target === "_blank" ? "noopener noreferrer" : undefined}
                   href={link.href}
                   className={`transition-all duration-100 ${
                     router.pathname === link.href
@@ -157,6 +158,7 @@ export default function NavBar() {
                     <Link
                       href={link.href}
                       target={link.target}
+                      rel={link.target === "_blank" ? "noopener noreferrer" : undefined}
                       className="font-semibold my-auto"
                     >
                       {link.label}
